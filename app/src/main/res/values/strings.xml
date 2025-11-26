@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Controles_De_Seleccion</string>
+    <string name="titulo">Datos</string>
+        <string name="apellido">Ingresa tu apelllido</string>
+        <string name="nombre">Ingresa tu nombre</string>
+    <string name="gustos">Cuales son tus gusto </string>
+    <string name="enviar">Enviar </string>
+    <string name="click">Usted presiono el boton </string>
+    <string name="cal">Calculadora</string>
+
+    <string-array name="colegios">
+        <item>San Agustin</item>
+        <item>Salesianas</item>
+        <item>San Francisco</item>
+        <item>Fransiscanas</item>
+        <item>Jose Eliecer</item>
+        <item>La milagrosa</item>
+
+    </string-array>
+
+    <string name="ventaP">Venta de productos </string>
+    <string name="tv">Televisor</string>
+    <string name="rad">Radio</string>
+    <string name="desc">Descuento 10%</string>
+    <string name="producto">Producto</string>
+    <string name="calcular">Calcular</string>
+    <string name="pagar">Pagar</string>
+    <string name="descuento">Descuento</string>
+
+    <string-array name="equipos_futbol">
+        <item>Real Madrid</item>
+        <item>Barcelona</item>
+        <item>Manchester United</item>
+        <item>Bayern Múnich</item>
+        <item>Juventus</item>
+    </string-array>
+
+
+
+</resources>
